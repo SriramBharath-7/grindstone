@@ -1,0 +1,12 @@
+run = "python grindstone_bot.py"
+language = "python3"
+
+[nix]
+channel = "stable-23_11"
+
+[unitTest]
+language = "python3"
+
+[packaging]
+manager = "pip"
+requirementsFile = "requirements.txt"

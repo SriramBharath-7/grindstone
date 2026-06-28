@@ -1,0 +1,43 @@
+# Environment variables (contains bot token)
+.env
+.env.local
+.env.*.local
+
+# Database (local user data)
+grind_data.json
+grind_data.*.json
+*.corrupt-*.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Audio files (generated locally)
+focus_chime.wav
+focus_chime.mp3
